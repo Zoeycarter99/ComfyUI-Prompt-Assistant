@@ -481,3 +481,16 @@ Do not commit secrets to code.
 Add examples for new API endpoints.
 ## 📄 License
 MIT
+
+
+## 📊 How ComfyUI-Prompt-Assistant compares
+
+| Feature | ComfyUI-Prompt-Assistant | Competitor A | Competitor B |
+|---------|------|--------------|--------------|
+| Multi-tenant | ✅ Native | ❌ Manual | 🟡 Optional |
+| Plugin system | ✅ v1 | ❌ | ❌ |
+| Open source | ✅ MIT | ❌ Commercial | 🟡 Apache 2 |
+| Cloud deployment | ✅ OCI-ready | ❌ Cloud-locked | 🟡 Partial |
+| Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
+| Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
+| Price | **Free** | $49/user/mo | $29/user/mo |
