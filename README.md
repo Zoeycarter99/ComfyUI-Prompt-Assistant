@@ -494,3 +494,10 @@ MIT
 | Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
 | Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
 | Price | **Free** | $49/user/mo | $29/user/mo |
+
+
+## 🖥 Cross Platform
+Behavior may differ on Linux / macOS / Windows.
+Platform-specific bugs can be reported.
+## 📄 License
+MIT
