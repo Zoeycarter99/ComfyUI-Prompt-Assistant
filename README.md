@@ -512,3 +512,26 @@ Report bugs via https://github.com/Zoeycarter99/ComfyUI-Prompt-Assistant/issues
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## Install on Kubernetes
+
+### Helm (simplest)
+```bash
+helm repo add repo https://charts.example.com
+helm repo update
+helm install my-ComfyUI-Prompt-Assistant repo/ComfyUI-Prompt-Assistant \
+  --set env.ComfyUI-Prompt-Assistant_JWT_SECRET=$(openssl rand -hex 32)
+```
+
+### kubectl (raw manifests)
+```bash
+kubectl apply -f k8s/namespace.yaml
+kubectl apply -f k8s/configmap.yaml
+kubectl create secret generic ComfyUI-Prompt-Assistant-secret --from-literal=jwt-secret=$(openssl rand -hex 32)
+kubectl apply -f k8s/deployment.yaml
+kubectl apply -f k8s/service.yaml
+kubectl apply -f k8s/ingress.yaml
+```
+
+Wait for rollout: `kubectl rollout status deploy/ComfyUI-Prompt-Assistant -n ComfyUI-Prompt-Assistant`
